@@ -1,6 +1,6 @@
 <h1 align="center">
   Hi 👋, I'm Ashwin | 
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://ashwin-s-intro.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge" alt="Portfolio" />
   </a>
 </h1>
